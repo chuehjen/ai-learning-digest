@@ -1,44 +1,44 @@
 {
   "schema_version": 1,
   "kind": "daily",
-  "date_bjt": "2026-12-01",
-  "generated_at_utc": "2026-12-01T11:55:00.537514Z",
-  "message": "【AI 每日动态｜12月01日】\n1. State of Open Source on Hugging Face: Fall 2026 — Hugging Face\nhttps://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026\n2. Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/\n3. How agents are reshaping software engineering — Google AI\nhttps://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/\n4. Valve cancels indie game showcase amid a deluge of AI slop — The Verge AI\nhttps://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop\n5. India leads Soket’s $27M round after VCs balked at its AI model ambitions — TechCrunch AI\nhttps://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
+  "date_bjt": "2026-12-03",
+  "generated_at_utc": "2026-12-02T18:16:48.565259Z",
+  "message": "【AI 每日动态｜12月03日】\n1. Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning — Hugging Face\nhttps://huggingface.co/blog/allenai/molmoweb2\n2. Bringing dots to more people in ChatGPT — OpenAI\nhttps://openai.com/index/bringing-dots-to-more-people-in-chatgpt\n3. We're rolling out a new model training control for Search Services History. — Google AI\nhttps://blog.google/products-and-platforms/products/search/search-services-history-controls/\n4. AI software factories still need human help, says Sonar CEO Tariq Shaukat — TechCrunch AI\nhttps://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/\n5. Instagram bans ‘unlabeled realistic AI content’ from recommendations — The Verge AI\nhttps://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
   "items": [
     {
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
       "source": "Hugging Face",
       "source_type": "primary",
-      "published_at_utc": "2026-11-30T22:15:02Z"
+      "published_at_utc": "2026-12-02T15:59:23Z"
     },
     {
-      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
-      "source": "AWS ML",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI",
       "source_type": "primary",
-      "published_at_utc": "2026-11-30T18:55:54Z"
+      "published_at_utc": "2026-12-02T00:00:00Z"
     },
     {
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
       "source": "Google AI",
       "source_type": "primary",
-      "published_at_utc": "2026-11-30T17:00:00Z"
+      "published_at_utc": "2026-11-30T15:00:00Z"
     },
     {
-      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
-      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-      "source": "The Verge AI",
-      "source_type": "press",
-      "published_at_utc": "2026-12-01T11:48:41Z"
-    },
-    {
-      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
       "source": "TechCrunch AI",
       "source_type": "press",
-      "published_at_utc": "2026-12-01T08:30:00Z"
+      "published_at_utc": "2026-12-02T17:02:00Z"
+    },
+    {
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "source": "The Verge AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-02T16:00:00Z"
     }
   ]
 }
