@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "daily",
+  "date_bjt": "2026-12-04",
+  "generated_at_utc": "2026-12-03T22:08:46.140175Z",
+  "message": "【AI 每日动态｜12月04日】\n1. Introducing mid-conversation instructions in the Gemini API — Google AI\nhttps://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/\n2. Molmo 3: Bringing 3D understanding and grounding to an open vision-language model — Hugging Face\nhttps://huggingface.co/blog/allenai/molmo3\n3. Intuit and OpenAI build NightFalcon to secure complex workflows — OpenAI\nhttps://openai.com/business/customer-stories/intuit\n4. OpenAI slapped with a human rights complaint over its climate pollution — The Verge AI\nhttps://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate\n5. The most important indicator in AI hasn’t turned red yet — TechCrunch AI\nhttps://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
+  "items": [
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-03T18:00:00Z"
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-03T15:55:32Z"
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-03T14:00:00Z"
+    },
+    {
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "source": "The Verge AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-03T20:22:46Z"
+    },
+    {
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "source": "TechCrunch AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-03T19:59:55Z"
+    }
+  ]
+}
