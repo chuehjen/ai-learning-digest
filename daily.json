@@ -2,22 +2,22 @@
   "schema_version": 1,
   "kind": "daily",
   "date_bjt": "2026-12-04",
-  "generated_at_utc": "2026-12-03T22:08:46.140175Z",
-  "message": "【AI 每日动态｜12月04日】\n1. Introducing mid-conversation instructions in the Gemini API — Google AI\nhttps://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/\n2. Molmo 3: Bringing 3D understanding and grounding to an open vision-language model — Hugging Face\nhttps://huggingface.co/blog/allenai/molmo3\n3. Intuit and OpenAI build NightFalcon to secure complex workflows — OpenAI\nhttps://openai.com/business/customer-stories/intuit\n4. OpenAI slapped with a human rights complaint over its climate pollution — The Verge AI\nhttps://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate\n5. The most important indicator in AI hasn’t turned red yet — TechCrunch AI\nhttps://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
+  "generated_at_utc": "2026-12-04T11:33:52.381124Z",
+  "message": "【AI 每日动态｜12月04日】\n1. Welcome Qwen 4: Cutting-edge intelligence on-device — Hugging Face\nhttps://huggingface.co/blog/qwen4\n2. Introducing mid-conversation instructions in the Gemini API — Google AI\nhttps://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/\n3. Intuit and OpenAI build NightFalcon to secure complex workflows — OpenAI\nhttps://openai.com/business/customer-stories/intuit\n4. Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate — TechCrunch AI\nhttps://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/\n5. Silicon Valley, is this your king? — The Verge AI\nhttps://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
   "items": [
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-04T00:00:00Z"
+    },
     {
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "source": "Google AI",
       "source_type": "primary",
       "published_at_utc": "2026-12-03T18:00:00Z"
-    },
-    {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "source": "Hugging Face",
-      "source_type": "primary",
-      "published_at_utc": "2026-12-03T15:55:32Z"
     },
     {
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -27,18 +27,18 @@
       "published_at_utc": "2026-12-03T14:00:00Z"
     },
     {
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "source": "The Verge AI",
-      "source_type": "press",
-      "published_at_utc": "2026-12-03T20:22:46Z"
-    },
-    {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "source": "TechCrunch AI",
       "source_type": "press",
-      "published_at_utc": "2026-12-03T19:59:55Z"
+      "published_at_utc": "2026-12-04T00:35:52Z"
+    },
+    {
+      "title": "Silicon Valley, is this your king?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "source": "The Verge AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-03T23:15:00Z"
     }
   ]
 }
