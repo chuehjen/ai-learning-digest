@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "kind": "weekly",
+  "date_bjt": "2026-12-05",
+  "generated_at_utc": "2026-12-05T07:57:08.082111Z",
+  "week_number": 8,
+  "message": "【AI 系统学习｜第8周｜安全与上线决策】\n主课视频：Red Teaming LLM Applications\nhttps://www.deeplearning.ai/courses/red-teaming-llm-applications\n配套播客：Red-Teaming after Mythos\nhttps://www.latent.space/p/gray-swan\n本周 5 小时：看课与笔记 90 分钟；听播客 60 分钟；动手练习 120 分钟；复盘 30 分钟。\n练习：为前几周的 AI 功能写上线检查表：证据、误用场景、责任人和回滚条件。\n课程可能需要登录；以页面实际开放内容为准。",
+  "items": [
+    {
+      "title": "Red Teaming LLM Applications",
+      "url": "https://www.deeplearning.ai/courses/red-teaming-llm-applications",
+      "source": "Course",
+      "format": "video"
+    },
+    {
+      "title": "Red-Teaming after Mythos",
+      "url": "https://www.latent.space/p/gray-swan",
+      "source": "Latent Space",
+      "format": "podcast"
+    }
+  ]
+}
