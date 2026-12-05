@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "daily",
+  "date_bjt": "2026-12-05",
+  "generated_at_utc": "2026-12-05T04:26:01.869991Z",
+  "message": "【AI 每日动态｜12月05日】\n1. Expanding AI access for California’s public servants — OpenAI\nhttps://openai.com/index/expanding-ai-access-california-government\n2. Monitor AWS Quick and Kiro usage and adoption across your organization — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/\n3. Ash: a leading Physical AI model built for the edge — Hugging Face\nhttps://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model\n4. In new SEC filing, Nvidia faults its own bosses as Huang probe continues — TechCrunch AI\nhttps://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/\n5. Trump is flip-flopping on Jensen Huang — or is he? — The Verge AI\nhttps://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
+  "items": [
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-04T16:00:00Z"
+    },
+    {
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+      "source": "AWS ML",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-04T15:47:36Z"
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-04T15:30:06Z"
+    },
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-05T01:29:08Z"
+    },
+    {
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "source": "The Verge AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-04T18:45:03Z"
+    }
+  ]
+}
