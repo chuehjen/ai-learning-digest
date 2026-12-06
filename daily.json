@@ -1,44 +1,44 @@
 {
   "schema_version": 1,
   "kind": "daily",
-  "date_bjt": "2026-12-05",
-  "generated_at_utc": "2026-12-05T04:26:01.869991Z",
-  "message": "【AI 每日动态｜12月05日】\n1. Expanding AI access for California’s public servants — OpenAI\nhttps://openai.com/index/expanding-ai-access-california-government\n2. Monitor AWS Quick and Kiro usage and adoption across your organization — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/\n3. Ash: a leading Physical AI model built for the edge — Hugging Face\nhttps://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model\n4. In new SEC filing, Nvidia faults its own bosses as Huang probe continues — TechCrunch AI\nhttps://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/\n5. Trump is flip-flopping on Jensen Huang — or is he? — The Verge AI\nhttps://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
+  "date_bjt": "2026-12-06",
+  "generated_at_utc": "2026-12-06T03:59:31.299036Z",
+  "message": "【AI 每日动态｜12月06日】\n1. Joint statement from OpenAI and Anthropic on recent advances in cryptography — OpenAI\nhttps://openai.com/index/joint-statement-recent-advances-cryptography\n2. The latest AI news we announced in November 2026 — Google AI\nhttps://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/\n3. Molmo 3: Bringing 3D understanding and grounding to an open vision-language model — Hugging Face\nhttps://huggingface.co/blog/allenai/molmo3\n4. Brooklyn art space faces backlash after hosting Palantir holiday party — The Verge AI\nhttps://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party\n5. OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ — TechCrunch AI\nhttps://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
   "items": [
     {
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "source": "OpenAI",
       "source_type": "primary",
-      "published_at_utc": "2026-12-04T16:00:00Z"
+      "published_at_utc": "2026-12-05T09:00:00Z"
     },
     {
-      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
-      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
-      "source": "AWS ML",
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": "Google AI",
       "source_type": "primary",
-      "published_at_utc": "2026-12-04T15:47:36Z"
+      "published_at_utc": "2026-12-03T17:00:00Z"
     },
     {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
       "source": "Hugging Face",
       "source_type": "primary",
-      "published_at_utc": "2026-12-04T15:30:06Z"
+      "published_at_utc": "2026-12-03T15:55:32Z"
     },
     {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "source": "TechCrunch AI",
-      "source_type": "press",
-      "published_at_utc": "2026-12-05T01:29:08Z"
-    },
-    {
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
       "source": "The Verge AI",
       "source_type": "press",
-      "published_at_utc": "2026-12-04T18:45:03Z"
+      "published_at_utc": "2026-12-05T22:46:47Z"
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-05T20:22:40Z"
     }
   ]
 }
