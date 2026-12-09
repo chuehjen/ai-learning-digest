@@ -1,44 +1,44 @@
 {
   "schema_version": 1,
   "kind": "daily",
-  "date_bjt": "2026-12-08",
-  "generated_at_utc": "2026-12-08T08:16:50.038256Z",
-  "message": "【AI 每日动态｜12月08日】\n1. Post-quantum SSH on the Hub — Hugging Face\nhttps://huggingface.co/blog/ssh-post-quantum\n2. Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/\n3. Join Google and Kaggle’s new AI Evaluation Intensive — Google AI\nhttps://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/\n4. Instinct and DoorDash team up for agent-led deliveries — TechCrunch AI\nhttps://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/\n5. Nvidia, Microsoft, and OpenAI team up to connect AI agents — The Verge AI\nhttps://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
+  "date_bjt": "2026-12-09",
+  "generated_at_utc": "2026-12-09T07:43:18.643323Z",
+  "message": "【AI 每日动态｜12月09日】\n1. Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200 — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/\n2. SPECTER3: Embeddings for scientific search and patent retrieval — Hugging Face\nhttps://huggingface.co/blog/allenai/specter3\n3. Scaling a coordinated response to critical vulnerabilities — OpenAI\nhttps://openai.com/index/vulnerability-response-with-ai\n4. Elon Musk’s Tesla-SpaceX mega-merger was never going to add up — TechCrunch AI\nhttps://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/\n5. Anthropic blocks Claude from cybersecurity research that could crack encryption — The Verge AI\nhttps://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
   "items": [
     {
-      "title": "Post-quantum SSH on the Hub",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "source": "Hugging Face",
-      "source_type": "primary",
-      "published_at_utc": "2026-12-08T00:00:00Z"
-    },
-    {
-      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
       "source": "AWS ML",
       "source_type": "primary",
-      "published_at_utc": "2026-12-07T21:20:42Z"
+      "published_at_utc": "2026-12-08T21:36:23Z"
     },
     {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "source": "Google AI",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face",
       "source_type": "primary",
-      "published_at_utc": "2026-12-07T18:00:00Z"
+      "published_at_utc": "2026-12-08T20:06:21Z"
     },
     {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-08T18:00:00Z"
+    },
+    {
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
       "source": "TechCrunch AI",
       "source_type": "press",
-      "published_at_utc": "2026-12-07T23:21:34Z"
+      "published_at_utc": "2026-12-08T23:54:44Z"
     },
     {
-      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
       "source": "The Verge AI",
       "source_type": "press",
-      "published_at_utc": "2026-12-07T18:26:12Z"
+      "published_at_utc": "2026-12-08T21:31:00Z"
     }
   ]
 }
