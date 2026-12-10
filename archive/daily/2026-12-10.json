@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "daily",
+  "date_bjt": "2026-12-10",
+  "generated_at_utc": "2026-12-10T11:19:57.737774Z",
+  "message": "【AI 每日动态｜12月10日】\n1. QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU — Hugging Face\nhttps://huggingface.co/blog/qvac/transcribepsy2\n2. Try your Google AI Ultra plan in eligible coding agents — Google AI\nhttps://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/\n3. OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm — OpenAI\nhttps://openai.com/index/violence-interventions-in-chatgpt\n4. Nothing plans to be more than a challenger in AI wearables, says Carl Pei — TechCrunch AI\nhttps://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/\n5. OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others — The Verge AI\nhttps://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
+  "items": [
+    {
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-10T09:18:08Z"
+    },
+    {
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Google AI",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-09T22:30:00Z"
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-09T18:00:00Z"
+    },
+    {
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "source": "TechCrunch AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-10T02:00:00Z"
+    },
+    {
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "source": "The Verge AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-09T23:19:04Z"
+    }
+  ]
+}
