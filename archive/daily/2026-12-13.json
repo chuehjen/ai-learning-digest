@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "daily",
+  "date_bjt": "2026-12-13",
+  "generated_at_utc": "2026-12-13T10:01:58.422303Z",
+  "message": "【AI 每日动态｜12月13日】\n1. How Mozilla used GPT-6 Cyber to find 146 Firefox bugs — OpenAI\nhttps://openai.com/business/customer-stories/mozilla-firefox-security\n2. Build conversational voice agents on WebRTC with Amazon IVS — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/\n3. The Open Data Behind Nemotron Models — Hugging Face\nhttps://huggingface.co/blog/nvidia/open-data-behind-nemotron-models\n4. Google may have paused its work with data labeling startup Mercor — TechCrunch AI\nhttps://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/\n5. Researchers derailed AI cyberattacks with video games — The Verge AI\nhttps://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
+  "items": [
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-11T00:00:00Z"
+    },
+    {
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+      "source": "AWS ML",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-10T21:29:28Z"
+    },
+    {
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-10T19:15:09Z"
+    },
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-12T20:50:56Z"
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-12T19:13:02Z"
+    }
+  ]
+}
