@@ -1,44 +1,44 @@
 {
   "schema_version": 1,
   "kind": "daily",
-  "date_bjt": "2026-12-13",
-  "generated_at_utc": "2026-12-13T10:01:58.422303Z",
-  "message": "【AI 每日动态｜12月13日】\n1. How Mozilla used GPT-6 Cyber to find 146 Firefox bugs — OpenAI\nhttps://openai.com/business/customer-stories/mozilla-firefox-security\n2. Build conversational voice agents on WebRTC with Amazon IVS — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/\n3. The Open Data Behind Nemotron Models — Hugging Face\nhttps://huggingface.co/blog/nvidia/open-data-behind-nemotron-models\n4. Google may have paused its work with data labeling startup Mercor — TechCrunch AI\nhttps://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/\n5. Researchers derailed AI cyberattacks with video games — The Verge AI\nhttps://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
+  "date_bjt": "2026-12-14",
+  "generated_at_utc": "2026-12-14T10:50:14.805952Z",
+  "message": "【AI 每日动态｜12月14日】\n1. How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/\n2. Playground is expanding to more countries and languages around the world. — Google AI\nhttps://blog.google/innovation-and-ai/technology/ai/playground-expansion/\n3. Training the next Olmo with Google Cloud TPUs — Hugging Face\nhttps://huggingface.co/blog/allenai/google-cloud-neurips\n4. In 2027, Apple could launch smart glasses and so many iPhones — TechCrunch AI\nhttps://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/\n5. OpenAI’s new water and power numbers are missing the big picture — The Verge AI\nhttps://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
   "items": [
     {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI",
-      "source_type": "primary",
-      "published_at_utc": "2026-12-11T00:00:00Z"
-    },
-    {
-      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+      "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
       "source": "AWS ML",
       "source_type": "primary",
-      "published_at_utc": "2026-12-10T21:29:28Z"
+      "published_at_utc": "2026-12-10T20:12:17Z"
     },
     {
-      "title": "The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": "Google AI",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-10T17:00:00Z"
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
       "source": "Hugging Face",
       "source_type": "primary",
-      "published_at_utc": "2026-12-10T19:15:09Z"
+      "published_at_utc": "2026-12-10T15:05:52Z"
     },
     {
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
       "source": "TechCrunch AI",
       "source_type": "press",
-      "published_at_utc": "2026-12-12T20:50:56Z"
+      "published_at_utc": "2026-12-13T21:51:05Z"
     },
     {
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
       "source": "The Verge AI",
       "source_type": "press",
-      "published_at_utc": "2026-12-12T19:13:02Z"
+      "published_at_utc": "2026-12-12T17:24:57Z"
     }
   ]
 }
