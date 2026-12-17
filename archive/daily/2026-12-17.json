@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "daily",
+  "date_bjt": "2026-12-17",
+  "generated_at_utc": "2026-12-17T03:18:17.524823Z",
+  "message": "【AI 每日动态｜12月17日】\n1. Build agentic customer research workflows with AWS Quick and Listen Labs — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/\n2. Advancing frontier cyber defense with Gemini Titanium — Google AI\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\n3. Hugging Face Memo Series — Hugging Face\nhttps://huggingface.co/blog/huggingface/hugging-face-memo-series-security\n4. Meta’s Muse can now make images and videos, so brace for holiday AI slop — TechCrunch AI\nhttps://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/\n5. You can talk to Muse on Meta’s AI smart glasses now — The Verge AI\nhttps://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
+  "items": [
+    {
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+      "source": "AWS ML",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-16T20:36:31Z"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google AI",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-16T16:00:00Z"
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-16T12:20:44Z"
+    },
+    {
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-17T01:09:22Z"
+    },
+    {
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "source": "The Verge AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-16T18:30:00Z"
+    }
+  ]
+}
