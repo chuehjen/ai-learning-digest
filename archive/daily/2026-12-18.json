@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "daily",
+  "date_bjt": "2026-12-18",
+  "generated_at_utc": "2026-12-18T02:27:55.054085Z",
+  "message": "【AI 每日动态｜12月18日】\n1. Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents — Hugging Face\nhttps://huggingface.co/blog/nvidia/nemotron-decide-handoff\n2. Build and refine dashboards through conversation in AWS Quick — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/\n3. Global post-election report — OpenAI\nhttps://openai.com/index/global-post-election-report\n4. Meta’s massive AI data center is putting Congress’ new permitting law to the test — The Verge AI\nhttps://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law\n5. Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it — TechCrunch AI\nhttps://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
+  "items": [
+    {
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "Hugging Face",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-17T22:51:03Z"
+    },
+    {
+      "title": "Build and refine dashboards through conversation in AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+      "source": "AWS ML",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-17T21:02:54Z"
+    },
+    {
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-17T17:00:00Z"
+    },
+    {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-18T02:01:55Z"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-18T01:32:25Z"
+    }
+  ]
+}
