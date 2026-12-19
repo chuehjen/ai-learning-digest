@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "daily",
+  "date_bjt": "2026-12-19",
+  "generated_at_utc": "2026-12-19T02:16:40.507237Z",
+  "message": "【AI 每日动态｜12月19日】\n1. Introducing GLM 5.4 on Amazon Bedrock — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/\n2. Google’s 2026 year in review: Research breakthroughs for the agentic era — Google AI\nhttps://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/\n3. Staying in the loop: Measuring human oversight of agent-mediated AI research — OpenAI\nhttps://openai.com/index/human-oversight-of-ai-research\n4. a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse — TechCrunch AI\nhttps://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/\n5. ChatGPT’s Skydive voice control is now on Windows — The Verge AI\nhttps://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
+  "items": [
+    {
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "source": "AWS ML",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-18T19:10:24Z"
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-18T16:00:00Z"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-18T11:30:00Z"
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-18T23:43:27Z"
+    },
+    {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-18T23:04:08Z"
+    }
+  ]
+}
