@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "daily",
+  "date_bjt": "2026-12-20",
+  "generated_at_utc": "2026-12-20T01:58:31.642598Z",
+  "message": "【AI 每日动态｜12月20日】\n1. Set numeric targets in Amazon SageMaker AI inference recommendations — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/\n2. How we built Intelligent UI in ChatGPT — OpenAI\nhttps://openai.com/index/how-we-built-intelligent-ui\n3. Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters — Hugging Face\nhttps://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts\n4. FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ — TechCrunch AI\nhttps://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/\n5. The year AI got better, and the backlash got worse — The Verge AI\nhttps://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
+  "items": [
+    {
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "source": "AWS ML",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-18T18:44:55Z"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-18T08:00:00Z"
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-18T05:00:13Z"
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-19T20:43:28Z"
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-19T15:00:00Z"
+    }
+  ]
+}
