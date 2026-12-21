@@ -1,44 +1,44 @@
 {
   "schema_version": 1,
   "kind": "daily",
-  "date_bjt": "2026-12-20",
-  "generated_at_utc": "2026-12-20T01:58:31.642598Z",
-  "message": "【AI 每日动态｜12月20日】\n1. Set numeric targets in Amazon SageMaker AI inference recommendations — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/\n2. How we built Intelligent UI in ChatGPT — OpenAI\nhttps://openai.com/index/how-we-built-intelligent-ui\n3. Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters — Hugging Face\nhttps://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts\n4. FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ — TechCrunch AI\nhttps://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/\n5. The year AI got better, and the backlash got worse — The Verge AI\nhttps://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
+  "date_bjt": "2026-12-21",
+  "generated_at_utc": "2026-12-21T02:16:42.652753Z",
+  "message": "【AI 每日动态｜12月21日】\n1. Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/\n2. Introducing GPT-Live-1.2 with full-duplex video — OpenAI\nhttps://openai.com/index/introducing-gpt-live-1-2\n3. The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level — Hugging Face\nhttps://huggingface.co/blog/qwen4-harness-adapters\n4. OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry — The Verge AI\nhttps://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift\n5. In India, astrology apps have overtaken dating apps, with a boost from AI — TechCrunch AI\nhttps://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
   "items": [
     {
-      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
-      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
       "source": "AWS ML",
       "source_type": "primary",
-      "published_at_utc": "2026-12-18T18:44:55Z"
+      "published_at_utc": "2026-12-18T18:17:12Z"
     },
     {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "source": "OpenAI",
       "source_type": "primary",
       "published_at_utc": "2026-12-18T08:00:00Z"
     },
     {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
       "source": "Hugging Face",
       "source_type": "primary",
-      "published_at_utc": "2026-12-18T05:00:13Z"
+      "published_at_utc": "2026-12-18T00:00:00Z"
     },
     {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "source": "TechCrunch AI",
-      "source_type": "press",
-      "published_at_utc": "2026-12-19T20:43:28Z"
-    },
-    {
-      "title": "The year AI got better, and the backlash got worse",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
       "source": "The Verge AI",
       "source_type": "press",
-      "published_at_utc": "2026-12-19T15:00:00Z"
+      "published_at_utc": "2026-12-21T02:03:04Z"
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-21T01:00:00Z"
     }
   ]
 }
