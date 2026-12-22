@@ -1,44 +1,44 @@
 {
   "schema_version": 1,
   "kind": "daily",
-  "date_bjt": "2026-12-21",
-  "generated_at_utc": "2026-12-21T02:16:42.652753Z",
-  "message": "【AI 每日动态｜12月21日】\n1. Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/\n2. Introducing GPT-Live-1.2 with full-duplex video — OpenAI\nhttps://openai.com/index/introducing-gpt-live-1-2\n3. The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level — Hugging Face\nhttps://huggingface.co/blog/qwen4-harness-adapters\n4. OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry — The Verge AI\nhttps://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift\n5. In India, astrology apps have overtaken dating apps, with a boost from AI — TechCrunch AI\nhttps://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
+  "date_bjt": "2026-12-22",
+  "generated_at_utc": "2026-12-22T03:57:21.064447Z",
+  "message": "【AI 每日动态｜12月22日】\n1. Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/\n2. Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters — Hugging Face\nhttps://huggingface.co/blog/LiquidAI/lfm3-dflash2\n3. 70 of our most helpful tips and prompts of 2026 — Google AI\nhttps://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/\n4. Nvidia scandal propels Congress to crack down on chip exports — The Verge AI\nhttps://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia\n5. Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it — TechCrunch AI\nhttps://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
   "items": [
     {
-      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
       "source": "AWS ML",
       "source_type": "primary",
-      "published_at_utc": "2026-12-18T18:17:12Z"
+      "published_at_utc": "2026-12-21T21:20:55Z"
     },
     {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI",
-      "source_type": "primary",
-      "published_at_utc": "2026-12-18T08:00:00Z"
-    },
-    {
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "source": "Hugging Face",
       "source_type": "primary",
-      "published_at_utc": "2026-12-18T00:00:00Z"
+      "published_at_utc": "2026-12-21T18:12:39Z"
     },
     {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google AI",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-21T16:00:00Z"
+    },
+    {
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
       "source": "The Verge AI",
       "source_type": "press",
-      "published_at_utc": "2026-12-21T02:03:04Z"
+      "published_at_utc": "2026-12-21T23:05:26Z"
     },
     {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "source": "TechCrunch AI",
       "source_type": "press",
-      "published_at_utc": "2026-12-21T01:00:00Z"
+      "published_at_utc": "2026-12-21T21:55:48Z"
     }
   ]
 }
