@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "daily",
+  "date_bjt": "2026-12-25",
+  "generated_at_utc": "2026-12-25T03:11:51.617238Z",
+  "message": "【AI 每日动态｜12月25日】\n1. How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/\n2. A Sonnet for Another Machine — OpenAI\nhttps://openai.com/index/surprising-agent-behavior-in-eim1\n3. In defense of OpenAI’s anti-capitalist poet AI agents — TechCrunch AI\nhttps://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/\n4. Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul — The Verge AI\nhttps://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update\n5. Why tech made us feel insane this year — TechCrunch AI\nhttps://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
+  "items": [
+    {
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+      "source": "AWS ML",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-23T23:54:25Z"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-23T00:00:00Z"
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-24T22:32:42Z"
+    },
+    {
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-24T18:00:00Z"
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch AI",
+      "source_type": "press",
+      "published_at_utc": "2026-12-24T16:01:28Z"
+    }
+  ]
+}
