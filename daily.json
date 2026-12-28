@@ -1,44 +1,44 @@
 {
   "schema_version": 1,
   "kind": "daily",
-  "date_bjt": "2026-12-27",
-  "generated_at_utc": "2026-12-27T02:39:08.093209Z",
-  "message": "【AI 每日动态｜12月27日】\n1. Centralize your dashboards in AWS Quick with agentic BI migration — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/\n2. Opening an OpenAI Office in Canada — OpenAI\nhttps://openai.com/index/opening-an-openai-office-in-canada\n3. North Korean crypto hacks are reportedly powered by AI and social engineering — TechCrunch AI\nhttps://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/\n4. Meta employees knew AI answers might ‘drive traffic away from publishers’ — The Verge AI\nhttps://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes\n5. Study finds AI chatbots abandon safe medical advice when users push back — TechCrunch AI\nhttps://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
+  "date_bjt": "2026-12-28",
+  "generated_at_utc": "2026-12-28T02:54:29.106860Z",
+  "message": "【AI 每日动态｜12月28日】\n1. From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/\n2. Introducing OpenAI Voyager — OpenAI\nhttps://openai.com/index/voyager\n3. Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’ — TechCrunch AI\nhttps://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/\n4. The night sky is not your server farm — The Verge AI\nhttps://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky\n5. Google says it’s adding guardrails to prevent Gemini from weakening cryptography — TechCrunch AI\nhttps://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
   "items": [
     {
-      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
-      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
       "source": "AWS ML",
       "source_type": "primary",
-      "published_at_utc": "2026-12-23T16:21:50Z"
+      "published_at_utc": "2026-12-22T23:03:22Z"
     },
     {
-      "title": "Opening an OpenAI Office in Canada",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
       "source": "OpenAI",
       "source_type": "primary",
-      "published_at_utc": "2026-12-22T00:00:00Z"
+      "published_at_utc": "2026-12-21T14:00:00Z"
     },
     {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "source": "TechCrunch AI",
       "source_type": "press",
-      "published_at_utc": "2026-12-26T21:30:32Z"
+      "published_at_utc": "2026-12-27T22:15:00Z"
     },
     {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
       "source": "The Verge AI",
       "source_type": "press",
-      "published_at_utc": "2026-12-24T13:08:03Z"
+      "published_at_utc": "2026-12-24T12:00:00Z"
     },
     {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "source": "TechCrunch AI",
       "source_type": "press",
-      "published_at_utc": "2026-12-26T18:25:12Z"
+      "published_at_utc": "2026-12-27T19:32:22Z"
     }
   ]
 }
