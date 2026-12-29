@@ -1,44 +1,44 @@
 {
   "schema_version": 1,
   "kind": "daily",
-  "date_bjt": "2026-12-28",
-  "generated_at_utc": "2026-12-28T02:54:29.106860Z",
-  "message": "【AI 每日动态｜12月28日】\n1. From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/\n2. Introducing OpenAI Voyager — OpenAI\nhttps://openai.com/index/voyager\n3. Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’ — TechCrunch AI\nhttps://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/\n4. The night sky is not your server farm — The Verge AI\nhttps://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky\n5. Google says it’s adding guardrails to prevent Gemini from weakening cryptography — TechCrunch AI\nhttps://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
+  "date_bjt": "2026-12-29",
+  "generated_at_utc": "2026-12-29T04:41:15.401105Z",
+  "message": "【AI 每日动态｜12月29日】\n1. How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/\n2. 6 ways to stick to your 2027 resolutions with Search — Google AI\nhttps://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/\n3. AI’s gift to workers in 2027 could be more security holes to patch — TechCrunch AI\nhttps://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/\n4. Trump refuses to sign tougher AI export control bill — but will let it become law — The Verge AI\nhttps://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act\n5. Can a word-guessing game keep AI under control? — TechCrunch AI\nhttps://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
   "items": [
     {
-      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
       "source": "AWS ML",
       "source_type": "primary",
-      "published_at_utc": "2026-12-22T23:03:22Z"
+      "published_at_utc": "2026-12-28T18:05:17Z"
     },
     {
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "source": "OpenAI",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI",
       "source_type": "primary",
-      "published_at_utc": "2026-12-21T14:00:00Z"
+      "published_at_utc": "2026-12-28T16:00:00Z"
     },
     {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "source": "TechCrunch AI",
       "source_type": "press",
-      "published_at_utc": "2026-12-27T22:15:00Z"
+      "published_at_utc": "2026-12-28T22:30:28Z"
     },
     {
-      "title": "The night sky is not your server farm",
-      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
       "source": "The Verge AI",
       "source_type": "press",
-      "published_at_utc": "2026-12-24T12:00:00Z"
+      "published_at_utc": "2026-12-28T15:13:10Z"
     },
     {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "source": "TechCrunch AI",
       "source_type": "press",
-      "published_at_utc": "2026-12-27T19:32:22Z"
+      "published_at_utc": "2026-12-28T21:27:00Z"
     }
   ]
 }
