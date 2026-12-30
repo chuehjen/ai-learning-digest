@@ -1,44 +1,44 @@
 {
   "schema_version": 1,
   "kind": "daily",
-  "date_bjt": "2026-12-29",
-  "generated_at_utc": "2026-12-29T04:41:15.401105Z",
-  "message": "【AI 每日动态｜12月29日】\n1. How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/\n2. 6 ways to stick to your 2027 resolutions with Search — Google AI\nhttps://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/\n3. AI’s gift to workers in 2027 could be more security holes to patch — TechCrunch AI\nhttps://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/\n4. Trump refuses to sign tougher AI export control bill — but will let it become law — The Verge AI\nhttps://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act\n5. Can a word-guessing game keep AI under control? — TechCrunch AI\nhttps://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
+  "date_bjt": "2026-12-30",
+  "generated_at_utc": "2026-12-30T03:33:27.493349Z",
+  "message": "【AI 每日动态｜12月30日】\n1. Reuse Layer: What compounds when AI engineers leave the room — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/\n2. 60 of our biggest announcements in 2026 — Google AI\nhttps://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/\n3. Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture — TechCrunch AI\nhttps://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/\n4. Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work — The Verge AI\nhttps://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording\n5. We dug, we pestered, we published: our favorite scoops of 2026 — TechCrunch AI\nhttps://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
   "items": [
     {
-      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
       "source": "AWS ML",
       "source_type": "primary",
-      "published_at_utc": "2026-12-28T18:05:17Z"
+      "published_at_utc": "2026-12-29T16:52:04Z"
     },
     {
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
       "source": "Google AI",
       "source_type": "primary",
-      "published_at_utc": "2026-12-28T16:00:00Z"
+      "published_at_utc": "2026-12-29T15:00:00Z"
     },
     {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "source": "TechCrunch AI",
       "source_type": "press",
-      "published_at_utc": "2026-12-28T22:30:28Z"
+      "published_at_utc": "2026-12-30T00:02:26Z"
     },
     {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "source": "The Verge AI",
       "source_type": "press",
-      "published_at_utc": "2026-12-28T15:13:10Z"
+      "published_at_utc": "2026-12-29T22:44:41Z"
     },
     {
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "source": "TechCrunch AI",
       "source_type": "press",
-      "published_at_utc": "2026-12-28T21:27:00Z"
+      "published_at_utc": "2026-12-29T23:23:56Z"
     }
   ]
 }
