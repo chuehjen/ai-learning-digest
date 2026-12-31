@@ -1,44 +1,44 @@
 {
   "schema_version": 1,
   "kind": "daily",
-  "date_bjt": "2026-12-30",
-  "generated_at_utc": "2026-12-30T03:33:27.493349Z",
-  "message": "【AI 每日动态｜12月30日】\n1. Reuse Layer: What compounds when AI engineers leave the room — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/\n2. 60 of our biggest announcements in 2026 — Google AI\nhttps://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/\n3. Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture — TechCrunch AI\nhttps://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/\n4. Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work — The Verge AI\nhttps://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording\n5. We dug, we pestered, we published: our favorite scoops of 2026 — TechCrunch AI\nhttps://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
+  "date_bjt": "2026-12-31",
+  "generated_at_utc": "2026-12-31T03:43:44.077225Z",
+  "message": "【AI 每日动态｜12月31日】\n1. Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/\n2. The latest AI news we announced in December 2026 — Google AI\nhttps://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/\n3. How to get the AI pop-ups in your Google Docs to go away — TechCrunch AI\nhttps://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/\n4. Google’s Gemini AI code breach is being investigated by the FBI — The Verge AI\nhttps://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi\n5. How Senpex built a logistics MCP server on Amazon Bedrock AgentCore — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
   "items": [
     {
-      "title": "Reuse Layer: What compounds when AI engineers leave the room",
-      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
       "source": "AWS ML",
       "source_type": "primary",
-      "published_at_utc": "2026-12-29T16:52:04Z"
+      "published_at_utc": "2026-12-30T23:30:18Z"
     },
     {
-      "title": "60 of our biggest announcements in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
       "source": "Google AI",
       "source_type": "primary",
       "published_at_utc": "2026-12-29T15:00:00Z"
     },
     {
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
       "source": "TechCrunch AI",
       "source_type": "press",
-      "published_at_utc": "2026-12-30T00:02:26Z"
+      "published_at_utc": "2026-12-30T15:27:00Z"
     },
     {
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "source": "The Verge AI",
       "source_type": "press",
-      "published_at_utc": "2026-12-29T22:44:41Z"
+      "published_at_utc": "2026-12-30T14:28:47Z"
     },
     {
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "source": "TechCrunch AI",
-      "source_type": "press",
-      "published_at_utc": "2026-12-29T23:23:56Z"
+      "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "source": "AWS ML",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-30T19:26:23Z"
     }
   ]
 }
