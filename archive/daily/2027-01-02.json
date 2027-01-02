@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "daily",
+  "date_bjt": "2027-01-02",
+  "generated_at_utc": "2027-01-02T03:31:27.214761Z",
+  "message": "【AI 每日动态｜01月02日】\n1. Dropbox transforms product launch process with AWS Quick — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/\n2. Plaud says a hacker may have accessed your private recordings and conversations — The Verge AI\nhttps://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder\n3. How to regain control of your feed if you’re sticking with social media — TechCrunch AI\nhttps://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/\n4. Anthropic says it ‘unintentionally’ sent chat and location data to a third party — The Verge AI\nhttps://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift\n5. From first sign-in to working app: AWS Quick User Group – Bengaluru — AWS ML\nhttps://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/\n英文原文为主；标题与链接来自原发布方，供你挑选精读。",
+  "items": [
+    {
+      "title": "Dropbox transforms product launch process with AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "source": "AWS ML",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-30T16:32:47Z"
+    },
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge AI",
+      "source_type": "press",
+      "published_at_utc": "2027-01-01T21:08:31Z"
+    },
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch AI",
+      "source_type": "press",
+      "published_at_utc": "2027-01-01T18:00:00Z"
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge AI",
+      "source_type": "press",
+      "published_at_utc": "2027-01-01T16:56:47Z"
+    },
+    {
+      "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+      "source": "AWS ML",
+      "source_type": "primary",
+      "published_at_utc": "2026-12-30T16:30:52Z"
+    }
+  ]
+}
